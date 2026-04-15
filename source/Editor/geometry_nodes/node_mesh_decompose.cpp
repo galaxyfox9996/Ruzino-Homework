@@ -5,6 +5,7 @@ NODE_DEF_OPEN_SCOPE
 NODE_DECLARATION_FUNCTION(mesh_decompose)
 {
     b.add_input<Geometry>("Mesh");
+    
 
     b.add_output<std::vector<glm::vec3>>("Vertices");
     b.add_output<std::vector<int>>("FaceVertexCounts");
